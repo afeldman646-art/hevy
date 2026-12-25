@@ -1,5 +1,6 @@
 {
-  "crons": [
-    { "path": "/api/cron/sync", "schedule": "0 8 * * *" }
-  ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "sync": { "schedule": "0 8 * * *", "path": "/api/cron/sync", "requestMethod": "GET" }
+  }
 }
